@@ -1,2 +1,2 @@
 # git_test
-learning git on odin project
+Hello Odin!
